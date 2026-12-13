@@ -8,18 +8,18 @@
   <body>
     <script>
       let arr = [1, 5, 9];
-      let key = arr[0];
+      let key=0;
       for (let i = 1; i < arr.length; i++) {
-        if (key < arr[i]) {
-          while (key < arr[i]) {
-            key++;
-            while (key < arr[i]) {
-              console.log(key);
-              key++;
+          key=arr[i-1];
+          console.log("Comparing key="+key+" and array element "+arr[i])
+          if (key < arr[i]) {
+              while (key+1 < arr[i]) {
+                  key++;
+                  console.log(key);
+                }
             }
-          }
         }
-      }
+      
     </script>
   </body>
 </html>
